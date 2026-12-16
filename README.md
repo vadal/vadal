@@ -29,7 +29,7 @@ I recently migrated its embedding infrastructure away from a deprecated propriet
 
 I love sharing my knowledge at conferences and meetups.
 
-* **WTM Sri Lanka x Global Entrepreneurship Week Sri Lanka:** Is this idea worth building?
+* **WTM Sri Lanka x Global Entrepreneurship Week Sri Lanka - 2026:** Is this idea worth building?
 * **PyCon Greece 2026 - Poster:** The Hidden Representational Dangers of Proprietary Embedding Models
 * **WTM Greece Tech Summit - 2026:** The Three (Gen)AI Myths That Break Your System
 * **PyLadies Athens 1st Meetup - 2025:** PyScript Christmas Workshop

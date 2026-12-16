@@ -29,6 +29,7 @@ I recently migrated its embedding infrastructure away from a deprecated propriet
 
 I love sharing my knowledge at conferences and meetups.
 
+* **WTM Sri Lanka x Global Entrepreneurship Week Sri Lanka:** Is this idea worth building?
 * **PyCon Greece 2026 - Poster:** The Hidden Representational Dangers of Proprietary Embedding Models
 * **WTM Greece Tech Summit - 2026:** The Three (Gen)AI Myths That Break Your System
 * **PyLadies Athens 1st Meetup - 2025:** PyScript Christmas Workshop
@@ -44,6 +45,9 @@ I love sharing my knowledge at conferences and meetups.
 
 When I am not writing code, there is a good chance I am writing about code. I regularly publish approachable deep dives on AI, ML and software engineering, mainly on **ITNEXT**.
 
+* Deep AI Learning Part 2: Building Neurons, Layers, and the Training Loop
+* Deep AI Learning Part 1: Building an Autograd Engine
+* The First-Principles Methodology: A Code-First Approach to Learning
 * How I Connected Prefect Cloud to GCP Cloud Run Jobs Without a Paid Subscription
 * Vendor Lock-In in the Embedding Layer: A Migration Story
 * Generative AI Agents Explained: From Tools to Multi-Agent Systems (Beginner-Friendly Guide)
@@ -60,7 +64,7 @@ You can find all my articles [here](https://medium.com/@vadal_)
 
 I am deeply committed to helping others thrive in tech, especially women. This is technically my “second life,” although it has somehow become as busy as the first one.
 
-* **Maintainer** of the Greek translation of Python’s official documentation.
+* **Contributor** of the Greek translation of Python’s official documentation.
 * **Organizer** for **GDG Athens**, **PyLadies Athens**, **PyGreece**, **PyCon Greece** and **Boundless Minds**.
 * **Taught 500+ people** about web development.
 * **Women Techmakers Ambassador** and member of **Global Transition Advisory Council** advocating for DEI, mentoring, and organizing events.
